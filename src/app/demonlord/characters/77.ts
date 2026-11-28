@@ -1,4 +1,5 @@
 import type { Character } from '../demonlord-models';
+import { TalentOrigin } from '../demonlord-models';
 import { SourceBook, SpellType } from '../components/magic/magic-models';
 import {
   Alchimie,
@@ -95,14 +96,15 @@ export const characterData: Character = {
   ],
   activeAfflictions: [],
   talents: [
-    { name: 'Corps mécanique', description: '', source: SourceBook.CORE },
-    { name: 'Tour de magie', description: '', source: SourceBook.CORE },
-    { name: 'Perception de la magie', description: '', source: SourceBook.CORE },
-    { name: 'Récupération de sorts', description: '', source: SourceBook.CORE },
-    { name: 'Livre du Grand-Brasseur', description: '', source: SourceBook.COMPANION },
-    { name: 'Se référer à la recette', description: '', source: SourceBook.COMPANION },
-    { name: 'Contresort', description: '', source: SourceBook.CORE },
-    { name: 'Clef', description: '', source: SourceBook.CORE },
+    { name: 'Clef', description: '', source: SourceBook.CORE, origin: TalentOrigin.ASCENDANCE, level: 0 },
+    { name: 'Corps mécanique', description: '', source: SourceBook.CORE, origin: TalentOrigin.ASCENDANCE, level: 0 },
+    { name: 'Pousser les engrenages', description: 'Vous pouvez effectuer une action supplémentaire au cours de votre tour. À la fin de votre tour, lancez 1d6. Si vous obtenez un résultat impair, vous devenez un objet à la fin de votre tour.', source: SourceBook.CORE, origin: TalentOrigin.ASCENDANCE, level: 4 },
+    { name: 'Tour de magie', description: '', source: SourceBook.CORE, origin: TalentOrigin.APPRENTI, level: 1 },
+    { name: 'Perception de la magie', description: '', source: SourceBook.CORE, origin: TalentOrigin.APPRENTI, level: 1 },
+    { name: 'Récupération de sorts', description: '', source: SourceBook.CORE, origin: TalentOrigin.APPRENTI, level: 2 },
+    { name: 'Contresort', description: '', source: SourceBook.CORE, origin: TalentOrigin.APPRENTI, level: 5 },
+    { name: 'Livre du Grand-Brasseur', description: '', source: SourceBook.COMPANION, origin: TalentOrigin.EXPERT, level: 3 },
+    { name: 'Se référer à la recette', description: '', source: SourceBook.COMPANION, origin: TalentOrigin.EXPERT, level: 3 },
   ],
   magic: {
     power: 3,
