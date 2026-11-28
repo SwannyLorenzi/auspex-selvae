@@ -19,6 +19,7 @@ export interface Talent {
   source: string;
   origin: TalentOrigin;
   level: number;
+  originLabel: string;
 }
 
 export interface Character {

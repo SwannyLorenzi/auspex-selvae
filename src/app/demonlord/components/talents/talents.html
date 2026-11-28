@@ -15,7 +15,7 @@
       ">
       <div class="talent-header">
         <span class="talent-name">{{ talent.name }}</span>
-        <span class="talent-level">Niv. {{ talent.level }}</span>
+        <span class="talent-level">{{ talent.originLabel }} Niv. {{ talent.level }}</span>
       </div>
 
       @if (expanded() === talent.name) {

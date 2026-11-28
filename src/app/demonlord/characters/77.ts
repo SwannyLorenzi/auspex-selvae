@@ -96,15 +96,15 @@ export const characterData: Character = {
   ],
   activeAfflictions: [],
   talents: [
-    { name: 'Clef', description: '', source: SourceBook.CORE, origin: TalentOrigin.ASCENDANCE, level: 0 },
-    { name: 'Corps mécanique', description: '', source: SourceBook.CORE, origin: TalentOrigin.ASCENDANCE, level: 0 },
-    { name: 'Pousser les engrenages', description: 'Vous pouvez effectuer une action supplémentaire au cours de votre tour. À la fin de votre tour, lancez 1d6. Si vous obtenez un résultat impair, vous devenez un objet à la fin de votre tour.', source: SourceBook.CORE, origin: TalentOrigin.ASCENDANCE, level: 4 },
-    { name: 'Tour de magie', description: '', source: SourceBook.CORE, origin: TalentOrigin.APPRENTI, level: 1 },
-    { name: 'Perception de la magie', description: '', source: SourceBook.CORE, origin: TalentOrigin.APPRENTI, level: 1 },
-    { name: 'Récupération de sorts', description: '', source: SourceBook.CORE, origin: TalentOrigin.APPRENTI, level: 2 },
-    { name: 'Contresort', description: '', source: SourceBook.CORE, origin: TalentOrigin.APPRENTI, level: 5 },
-    { name: 'Livre du Grand-Brasseur', description: '', source: SourceBook.COMPANION, origin: TalentOrigin.EXPERT, level: 3 },
-    { name: 'Se référer à la recette', description: '', source: SourceBook.COMPANION, origin: TalentOrigin.EXPERT, level: 3 },
+    { name: 'Clef', description: '', source: SourceBook.CORE, origin: TalentOrigin.ASCENDANCE, level: 0, originLabel: 'Automate' },
+    { name: 'Corps mécanique', description: '', source: SourceBook.CORE, origin: TalentOrigin.ASCENDANCE, level: 0, originLabel: 'Automate' },
+    { name: 'Pousser les engrenages', description: 'Vous pouvez effectuer une action supplémentaire au cours de votre tour. À la fin de votre tour, lancez 1d6. Si vous obtenez un résultat impair, vous devenez un objet à la fin de votre tour.', source: SourceBook.CORE, origin: TalentOrigin.ASCENDANCE, level: 4, originLabel: 'Automate' },
+    { name: 'Tour de magie', description: '', source: SourceBook.CORE, origin: TalentOrigin.APPRENTI, level: 1, originLabel: 'Magicienne' },
+    { name: 'Perception de la magie', description: '', source: SourceBook.CORE, origin: TalentOrigin.APPRENTI, level: 1, originLabel: 'Magicienne' },
+    { name: 'Récupération de sorts', description: '', source: SourceBook.CORE, origin: TalentOrigin.APPRENTI, level: 2, originLabel: 'Magicienne' },
+    { name: 'Contresort', description: '', source: SourceBook.CORE, origin: TalentOrigin.APPRENTI, level: 5, originLabel: 'Magicienne' },
+    { name: 'Livre du Grand-Brasseur', description: '', source: SourceBook.COMPANION, origin: TalentOrigin.EXPERT, level: 3, originLabel: 'Grand Brasseur' },
+    { name: 'Se référer à la recette', description: '', source: SourceBook.COMPANION, origin: TalentOrigin.EXPERT, level: 3, originLabel: 'Grand Brasseur' },
   ],
   magic: {
     power: 3,
@@ -177,8 +177,8 @@ export const characterData: Character = {
          <p>Une pluie d'huile s'abat sur toute la zone.
          Elle est extrêmement glissante et la transforme en terrain difficile.
          Une fois par round, lorsqu'une créature se déplace sur une surface de cette zone autrement qu'en rampant ou tente de s'y mettre debout,
-         elle doit réussir un test d'Agilité avec 3 désavantages ou tomber à terre.
-         Toute créature qui tente de ramasser un objet dans l'huile doit réussir un test d'Agilité avec 3 désavantages.
+         elle doit réussir un test d'Agilité avec 1 désavantage ou tomber à terre.
+         Toute créature qui tente de ramasser un objet dans l'huile doit réussir un test d'Agilité avec 1 désavantage.
          En cas d'échec, l'objet lui échappe et atterrit à 1d3 m dans une direction aléatoire.</p>
          <p>L'huile est inflammable.
          Si un objet de la zone subit des dégâts de feu, la zone entière s'enflamme et brûle pendant 1d6 min, remplissant l'air d'une fumée âcre.
@@ -329,9 +329,9 @@ espace doit réussir un test de Perception ou subir 3d6 dégâts.</p>
 comporte de manière réaliste et utilise votre valeur d'Intellect pour ses caractéristiques, sa Défense et sa Santé. Elle
 ignore toutes les afflictions et disparaît quand elle est neutralisée, ce qui met un terme à l'effet. Pendant la durée du
 sort, vous pouvez utiliser une action pour déplacer l'illusion
-jusqu'à 10 m et attaquer une créature à 1 m d'elle qui peut la
+jusqu\'à 10 m et attaquer une créature à 1 m d'elle qui peut la
 voir et qui pense qu'elle est réelle. Effectuez un jet d'attaque
-d'Intellect contre sa Perception. Sur un succès, la cible croit
+d'Intellect contre sa Volonté. Sur un succès, la cible croit
 qu'elle a été blessée, brûlée ou affectée d'une autre manière
 par l'illusion et subit 4d6 dégâts.</p>
         `,

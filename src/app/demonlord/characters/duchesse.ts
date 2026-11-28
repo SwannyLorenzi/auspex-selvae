@@ -154,6 +154,7 @@ export const characterData: Character = {
       source: SourceBook.ARCANES,
       origin: TalentOrigin.ASCENDANCE,
       level: 0,
+      originLabel: 'Vampire',
     },
     {
       name: 'Lié au sire',
@@ -161,6 +162,7 @@ export const characterData: Character = {
       source: SourceBook.ARCANES,
       origin: TalentOrigin.ASCENDANCE,
       level: 0,
+      originLabel: 'Vampire',
     },
     {
       name: 'Apparence effrayante',
@@ -168,6 +170,7 @@ export const characterData: Character = {
       source: SourceBook.ARCANES,
       origin: TalentOrigin.ASCENDANCE,
       level: 0,
+      originLabel: 'Vampire',
     },
     {
       name: 'Arme naturelle',
@@ -175,6 +178,7 @@ export const characterData: Character = {
       source: SourceBook.ARCANES,
       origin: TalentOrigin.ASCENDANCE,
       level: 0,
+      originLabel: 'Vampire',
     },
     {
       name: 'Existence contre nature',
@@ -182,6 +186,7 @@ export const characterData: Character = {
       source: SourceBook.ARCANES,
       origin: TalentOrigin.ASCENDANCE,
       level: 0,
+      originLabel: 'Vampire',
     },
     {
       name: 'Réserve de sang',
@@ -189,6 +194,7 @@ export const characterData: Character = {
       source: SourceBook.ARCANES,
       origin: TalentOrigin.ASCENDANCE,
       level: 0,
+      originLabel: 'Vampire',
     },
     {
       name: 'Guérison par le sang',
@@ -196,6 +202,7 @@ export const characterData: Character = {
       source: SourceBook.ARCANES,
       origin: TalentOrigin.ASCENDANCE,
       level: 0,
+      originLabel: 'Vampire',
     },
     {
       name: 'Torpeur',
@@ -203,6 +210,7 @@ export const characterData: Character = {
       source: SourceBook.ARCANES,
       origin: TalentOrigin.ASCENDANCE,
       level: 0,
+      originLabel: 'Vampire',
     },
     {
       name: 'Absorption de sang',
@@ -210,6 +218,7 @@ export const characterData: Character = {
       source: SourceBook.ARCANES,
       origin: TalentOrigin.ASCENDANCE,
       level: 0,
+      originLabel: 'Vampire',
     },
     {
       name: 'Superstition : Argent métal',
@@ -217,6 +226,7 @@ export const characterData: Character = {
       source: SourceBook.ARCANES,
       origin: TalentOrigin.ASCENDANCE,
       level: 0,
+      originLabel: 'Vampire',
     },
     {
       name: 'Brûlé par le soleil',
@@ -224,6 +234,7 @@ export const characterData: Character = {
       source: SourceBook.ARCANES,
       origin: TalentOrigin.ASCENDANCE,
       level: 0,
+      originLabel: 'Vampire',
     },
     {
       name: 'Habile récupération',
@@ -231,6 +242,7 @@ export const characterData: Character = {
       source: SourceBook.CORE,
       origin: TalentOrigin.APPRENTI,
       level: 1,
+      originLabel: 'Roublarde',
     },
     {
       name: 'Ruse',
@@ -238,6 +250,7 @@ export const characterData: Character = {
       source: SourceBook.CORE,
       origin: TalentOrigin.APPRENTI,
       level: 1,
+      originLabel: 'Roublarde',
     },
     {
       name: "Saisir l'opportunité",
@@ -245,6 +258,7 @@ export const characterData: Character = {
       source: SourceBook.CORE,
       origin: TalentOrigin.APPRENTI,
       level: 2,
+      originLabel: 'Roublarde',
     },
     {
       name: 'Talent : escarmouche',
@@ -252,6 +266,7 @@ export const characterData: Character = {
       source: SourceBook.CORE,
       origin: TalentOrigin.APPRENTI,
       level: 2,
+      originLabel: 'Roublarde',
     },
   ],
   magic: {
