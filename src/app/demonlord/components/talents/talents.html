@@ -1,23 +1,29 @@
 <h2>Talents</h2>
 
-@for (talent of talents(); let last = $last; track talent.name) {
-  <button
-    type="button"
-    class="talent-card"
-    [class.last]="last"
-    [class.expanded]="expanded() === talent.name"
-    (click)="toggleExpanded(talent.name)"
-    [attr.aria-expanded]="expanded() === talent.name"
-    [attr.aria-label]="
-      talent.name + ' - ' + (expanded() === talent.name ? 'Replier' : 'Déplier')
-    ">
-    <span class="talent-name">{{ talent.name }}</span>
-
-    @if (expanded() === talent.name) {
-      <div class="talent-description">
-        {{ talent.description }}
-        <div class="source-block">Source : {{ talent.source }}</div>
+@for (group of groups(); track group.origin) {
+  <h3>{{ group.origin }}</h3>
+  @for (talent of group.talents; let last = $last; track talent.name) {
+    <button
+      type="button"
+      class="talent-card"
+      [class.last]="last"
+      [class.expanded]="expanded() === talent.name"
+      (click)="toggleExpanded(talent.name)"
+      [attr.aria-expanded]="expanded() === talent.name"
+      [attr.aria-label]="
+        talent.name + ' - ' + (expanded() === talent.name ? 'Replier' : 'Déplier')
+      ">
+      <div class="talent-header">
+        <span class="talent-name">{{ talent.name }}</span>
+        <span class="talent-level">{{ talent.originLabel }} Niv. {{ talent.level }}</span>
       </div>
-    }
-  </button>
+
+      @if (expanded() === talent.name) {
+        <div class="talent-description">
+          {{ talent.description }}
+          <div class="source-block">Source : {{ talent.source }}</div>
+        </div>
+      }
+    </button>
+  }
 }

@@ -6,10 +6,20 @@ import { Potion } from './components/master-brewer/master-brewer-models';
 import { Profession } from './components/professions/professions-models';
 import { Progression } from './components/progression/progression-models';
 
+export enum TalentOrigin {
+  ASCENDANCE = 'Ascendance',
+  APPRENTI = 'Apprenti',
+  EXPERT = 'Expert',
+  MAITRE = 'Maître',
+}
+
 export interface Talent {
   name: string;
   description: string;
   source: string;
+  origin: TalentOrigin;
+  level: number;
+  originLabel: string;
 }
 
 export interface Character {

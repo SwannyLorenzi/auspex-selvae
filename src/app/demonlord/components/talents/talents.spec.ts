@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { TalentsComponent } from './talents';
-import { type Talent } from '../../demonlord-models';
+import { type Talent, TalentOrigin } from '../../demonlord-models';
 import { characterData } from '../../../demonlord-data';
 
 describe('TalentsComponent', () => {
@@ -8,8 +8,8 @@ describe('TalentsComponent', () => {
   let fixture: ComponentFixture<TalentsComponent>;
 
   const sampleTalents: Talent[] = [
-    { name: 'Corps mécanique', description: 'Description du talent 1' },
-    { name: 'Tour de magie' },
+    { name: 'Corps mécanique', description: 'Description du talent 1', origin: TalentOrigin.ASCENDANCE, level: 0, source: 'Livre de base', originLabel: 'Automate' },
+    { name: 'Tour de magie', origin: TalentOrigin.APPRENTI, level: 1, source: 'Livre de base', originLabel: 'Magicien' },
   ];
 
   beforeEach(async () => {
