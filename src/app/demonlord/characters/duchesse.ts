@@ -110,6 +110,11 @@ const inventory: InventoryEquipment[] = [
     category: 'inventory',
     quantity: 1,
   },
+  {
+    name: 'Trousse de soins (utilisations)',
+    category: 'inventory',
+    quantity: 6,
+  },
 ];
 
 export const characterData: Character = {
@@ -276,5 +281,5 @@ export const characterData: Character = {
   potions: [],
   equipment: [...weapons, ...armors, ...inventory],
   defense: 13,
-  money: { totalShards: 3930 },
+  money: { totalShards: 8430 },
 };
